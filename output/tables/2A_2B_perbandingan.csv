@@ -1,0 +1,12 @@
+﻿Indikator,2A,2B,Selisih (2B − 2A)
+Ambang batas aman c_min (%),70,75,5
+Kuota ganti maksimum,2,3,1
+Siklus ganti (y_t = 1),75,75,
+Jumlah ganti,1,1,0
+Jumlah fast charging,64,62,-2
+Proporsi fast (%),40.0,38.75,-1.25
+Kapasitas minimum tercapai (%),70.04,75.11,5.069999999999993
+Biaya normal charging,4292.14,4497.5599999999995,205.41999999999916
+Biaya fast charging,1970.9,1831.4899999999998,-139.4100000000003
+Biaya penggantian,1941.77,1941.77,0.0
+Z2 (ribu Rp),8204.81,8270.819999999994,66.00999999999476
